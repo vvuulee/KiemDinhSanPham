@@ -1,4 +1,4 @@
-public class KiemTraSo {
+public class nguon1 {
     public static void main(String[] args) {
         // Khai báo một mảng các số nguyên
         int[] danhSachSo = {10, 15, 22, 37, 40, 53};
